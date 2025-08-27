@@ -1,0 +1,57 @@
+{
+  "bookings": [
+    {
+      "buyerUsername": "sajan",
+      "vendorUsername": "sathindu",
+      "businessName": "sathiya",
+      "businessType": "PHOTOGRAPHY",
+      "price": "40000",
+      "services": [
+        "photography",
+        "videography"
+      ]
+    },
+    {
+      "buyerUsername": "roshini",
+      "vendorUsername": "uththara",
+      "businessName": "uththara",
+      "businessType": "DECORATION",
+      "price": "15000",
+      "services": [
+        "decoration"
+      ]
+    },
+    {
+      "buyerUsername": "roshini",
+      "vendorUsername": "sathindu",
+      "businessName": "sathiya",
+      "businessType": "PHOTOGRAPHY",
+      "price": "10000",
+      "services": [
+        "photography",
+        "videography"
+      ]
+    },
+    {
+      "buyerUsername": "sajan",
+      "vendorUsername": "SAJAN",
+      "businessName": "SAJAN",
+      "businessType": "PHOTOGRAPHY",
+      "price": "10000",
+      "services": [
+        "photography"
+      ]
+    },
+    {
+      "buyerUsername": "sajan",
+      "vendorUsername": "piyumi",
+      "businessName": "piyumi",
+      "businessType": "DECORATION",
+      "price": "20000",
+      "services": [
+        "decoration"
+      ]
+    }
+  ],
+  "lastUpdated": "2025-05-20 04:02:54"
+}

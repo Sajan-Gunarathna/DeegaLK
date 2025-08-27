@@ -1,0 +1,153 @@
+{
+  "users": [
+    {
+      "username": "sajan",
+      "password": "1234567",
+      "email": "sajangunarathana25@gmail.com",
+      "firstName": "Sajan",
+      "lastName": "Gunarathna",
+      "dateRegistered": "2025-08-23 16:36:52",
+      "status": "active",
+      "userType": "BUYER",
+      "registeredBy": "IT24103989"
+    },
+    {
+      "username": "SAJAN",
+      "password": "1234567",
+      "email": "sajangunarathana25@gmail.com",
+      "firstName": "Sajan",
+      "lastName": "Gunarathna",
+      "dateRegistered": "2025-08-23 16:40:47",
+      "status": "active",
+      "userType": "VENDOR",
+      "registeredBy": "IT24103989",
+      "vendorDetails": {
+        "businessName": "SAJAN",
+        "businessType": "PHOTOGRAPHY",
+        "description": "no1 Photography in sri lanka",
+        "contactNumber": "0761203459",
+        "services": [
+          "photography"
+        ],
+        "Price": "10000",
+        "rating": 0.0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "username": "Sandaru",
+      "password": "123456",
+      "email": "sandarugunarathna@gmail.com",
+      "firstName": "sandaru",
+      "lastName": "gunarathna",
+      "dateRegistered": "2025-08-27 14:47:52",
+      "status": "active",
+      "userType": "BUYER",
+      "registeredBy": "IT24103989"
+    },
+    {
+      "username": "uththara",
+      "password": "123456",
+      "email": "uththararasindi007@gmail.com",
+      "firstName": "uththara",
+      "lastName": "rasindi",
+      "dateRegistered": "2025-08-27 14:48:49",
+      "status": "active",
+      "userType": "BUYER",
+      "registeredBy": "IT24103989"
+    },
+    {
+      "username": "sathindu",
+      "password": "123456",
+      "email": "sathindusuhansha@gmail.com",
+      "firstName": "sathindu",
+      "lastName": "suhansha",
+      "dateRegistered": "2025-08-27 14:49:12",
+      "status": "active",
+      "userType": "BUYER",
+      "registeredBy": "IT24103989"
+    },
+    {
+      "username": "thithira",
+      "password": "123456",
+      "email": "thithiradesilva@gmail.com",
+      "firstName": "thithira",
+      "lastName": "de silva",
+      "dateRegistered": "2025-08-27 14:50:09",
+      "status": "active",
+      "userType": "BUYER",
+      "registeredBy": "IT24103989"
+    },
+    {
+      "username": "sathindu12",
+      "password": "123456",
+      "email": "sathindusuhansha@gmail.com",
+      "firstName": "sathindu",
+      "lastName": "suhansha",
+      "dateRegistered": "2025-08-27 14:55:28",
+      "status": "active",
+      "userType": "VENDOR",
+      "registeredBy": "IT24103989",
+      "vendorDetails": {
+        "businessName": "sathiya12",
+        "businessType": "CARS",
+        "description": "hellow ",
+        "contactNumber": "0761203454",
+        "services": [
+          "cars"
+        ],
+        "Price": "50000",
+        "rating": 0.0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "username": "HIRUNA",
+      "password": "123456",
+      "email": "hirunagunapala@gmail.com",
+      "firstName": "hiruna",
+      "lastName": "gunapala",
+      "dateRegistered": "2025-08-27 14:58:47",
+      "status": "active",
+      "userType": "VENDOR",
+      "registeredBy": "IT24103989",
+      "vendorDetails": {
+        "businessName": "HIRUNA",
+        "businessType": "PHOTOGRAPHY",
+        "description": "hellow",
+        "contactNumber": "076120300",
+        "services": [
+          "photography",
+          "videography"
+        ],
+        "Price": "30000",
+        "rating": 0.0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "username": "piyumi",
+      "password": "123456",
+      "email": "piyumibagya@gmail.com",
+      "firstName": "piyumi",
+      "lastName": "bagya",
+      "dateRegistered": "2025-08-27 15:03:21",
+      "status": "active",
+      "userType": "VENDOR",
+      "registeredBy": "IT24103989",
+      "vendorDetails": {
+        "businessName": "piyumi",
+        "businessType": "DECORATION",
+        "description": "mal mal",
+        "contactNumber": "0761203999",
+        "services": [
+          "decoration"
+        ],
+        "Price": "20000",
+        "rating": 0.0,
+        "reviewCount": 0
+      }
+    }
+  ],
+  "lastUpdated": "2025-08-27 15:03:21"
+}
